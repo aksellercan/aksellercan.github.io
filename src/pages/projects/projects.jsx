@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import Github from '../../Components/Projects/github'
+import Github from '../../components/projects/Github'
 
 export default function Projects() {
 

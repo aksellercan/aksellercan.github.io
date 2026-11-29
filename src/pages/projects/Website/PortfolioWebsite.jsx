@@ -1,4 +1,4 @@
-import BasicComponent from "../../../Components/generators/BasicComponent"
+import BasicComponent from "../../../components/generators/BasicComponent"
 import portfolioStructure from "../../../assets/json/portfolio_spec.json"
 
 export default function portfolioWebsite() {

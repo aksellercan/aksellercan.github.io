@@ -1,7 +1,7 @@
-import Programs from '../../Components/Fun/programs'
-import Computers from '../../Components/Fun/computers'
-import Tools from '../../Components/skills/tools'
-import Interests from '../../Components/Fun/interests'
+import Programs from '../../components/fun/programs'
+import Computers from '../../components/fun/computers'
+import Tools from '../../components/skills/tools'
+import Interests from '../../components/fun/interests'
 
 export default function InterestsPage() {
     return <>
