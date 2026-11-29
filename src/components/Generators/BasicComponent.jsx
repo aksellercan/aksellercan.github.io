@@ -18,7 +18,7 @@ export default function BasicComponent({ formattedParagraphTextsList }) {
             formattedParagraphTextsList.structure.map((paragraph, key) => (
                 <div className="WholeBlockDiv" key={key} >
                     <div className="HeadLineDiv">
-                        <h1>{paragraph.title.content}</h1>
+                        <h1 style={paragraph.title.style}>{paragraph.title.content}</h1>
                     </div>
                     {
                         paragraph.type == ParagraphTypeEnum.NONE
