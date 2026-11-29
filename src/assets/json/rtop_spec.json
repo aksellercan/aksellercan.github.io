@@ -1,0 +1,33 @@
+{
+    "name": "rtop_spec",
+    "style": "column",
+    "page_styles": {
+        "display": "flex",
+        "justifyContent": "center",
+        "alignItems": "center",
+        "gap": "10px"
+    },
+    "structure": [
+        {
+            "title": {
+                "content": "rtop - Rust top implementation"
+            },
+            "content": "The systems programming project I'm currently working on is \"rtop\". It's a rust based top implementation likes of (htop, atop, btop, bpytop, top etc.). There is already a rust based top implementation called btm (bottom) which I like very much.",
+            "type": "paragraph"
+        },
+        {
+            "title": {
+                "content": ""
+            },
+            "content": "There isn't much to write about it currently as its very early. It literally uses syscall to read /proc for pid's. Furthermore, It's currently only linux (Tested on Archlinux LTS)",
+            "type": "paragraph"
+        },
+        {
+            "title": {
+                "content": ""
+            },
+            "content": "I want to add refreshing TUI and mac BSD support",
+            "type": "paragraph"
+        }
+    ]
+}
