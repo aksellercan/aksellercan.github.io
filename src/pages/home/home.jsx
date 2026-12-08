@@ -6,6 +6,7 @@ import Languages from '../../components/skills/languages'
 export default function Home() {
     return <>
         <Myself />
+
         <Education />
         <ProjectLinks />
         <Languages />
